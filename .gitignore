@@ -1,0 +1,22 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gemini
+.gemini_security/
+
+# Build
+backend/build/
+frontend/dist/
+frontend/node_modules/
+
+# Secrets
+.env
+.env.*
+!*.example
+firebase-service-account.json

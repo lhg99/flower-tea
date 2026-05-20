@@ -1,0 +1,22 @@
+# Java / Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Secrets (IMPORTANT)
+firebase-service-account.json
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
